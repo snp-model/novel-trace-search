@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">なぞって即検索</string>
+    <string name="accessibility_service_description">小説をなぞって素早く検索するためのサービスです。</string>
+</resources>
